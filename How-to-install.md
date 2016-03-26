@@ -94,7 +94,7 @@ or
             Require all granted
     </Directory>
 
-#### Alias `tangara-client`
-  * Do the same as `tangara-server̀` alias
+#### Alias `declick-client`
+  * Do the same as `declick-server̀` alias
 
 THEN RESTART ALL SERVICES
