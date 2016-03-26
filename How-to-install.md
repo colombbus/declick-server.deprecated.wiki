@@ -86,7 +86,7 @@ http://pastebin.com/DLkP9CKs
 
 or 
 
-    Alias /tangara-server/ "C:\Users\<USERNAME>\Documents\NetBeansProjects\declick-server/"
+    Alias /declick-server/ "C:\Users\<USERNAME>\Documents\NetBeansProjects\declick-server/"
      
     <Directory "C:\Users\<USERNAME>\Documents\NetBeansProjects\declick-server/">
             Options Indexes FollowSymLinks MultiViews
