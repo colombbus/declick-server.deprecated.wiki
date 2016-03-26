@@ -60,7 +60,7 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
   * `php app/console assets:install`
 
-### In Tangara-client 
+### In Declick-client 
 
   * Create `config.json` in `js/declick/resources/` based on `config.json.dist`
 
