@@ -80,7 +80,8 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
       ie : `C:\Users\<USERNAME>\Documents\NetBeansProjects\declick-server `
 
-    3. Then open `C:\wamp\alias\declick-server.conf` and edit it into: 
+    3. Then open `C:\wamp\alias\declick-server.conf` and edit it 
+into: 
 
     Alias /declick-server/ "C:\Users\<USERNAME>\Documents\NetBeansProjects\declick-server/"
      
@@ -97,7 +98,8 @@ THEN RESTART ALL SERVICES
 
 #### Warning: SessionHandler::read(): open
 
-  * Add in `config.yml`: framework > session
+  * Add in `config.yml`: 
+framework > session
 
     handler_id: session.handler.native_file
     save_path: "%kernel.root_dir%/sessions"
