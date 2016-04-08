@@ -106,3 +106,8 @@ Add in `config.yml`:
             handler_id: session.handler.native_file
             save_path: "%kernel.root_dir%/sessions"
 
+autre erreur
+
+    services:
+        fos_user.doctrine_registry:
+        alias: doctrine
