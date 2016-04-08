@@ -99,7 +99,8 @@ THEN RESTART ALL SERVICES
 
 #### Warning: SessionHandler::read(): open
 
-Add in `config.yml`: 
+  * Add 
+in `config.yml`: 
 
 
    framework:
