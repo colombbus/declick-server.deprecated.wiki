@@ -106,7 +106,11 @@ Add in `config.yml`:
             handler_id: session.handler.native_file
             save_path: "%kernel.root_dir%/sessions"
 
-autre erreur
+#### Non-existent service "fos_user.doctrine_registry"
+
+On this error: 
+
+You have requested a non-existent service "fos_user.doctrine_registry"
 
     services:
         fos_user.doctrine_registry:
