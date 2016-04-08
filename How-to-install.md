@@ -102,6 +102,7 @@ THEN RESTART ALL SERVICES
 Add in `config.yml`: 
 framework > session 
 
+      framework
       handler_id: session.handler.native_file
       save_path: "%kernel.root_dir%/sessions"
 
