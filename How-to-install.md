@@ -70,6 +70,11 @@ More informations about `composer.phar` and `vendor` [here](http://symfony.com/f
 
   * Remove the `.htaccess` in `declick-server/web`
 
+#### Warning: SessionHandler::read(): open
+  * Add in `config.yml`: framework > session
+    handler_id: session.handler.native_file
+    save_path: "%kernel.root_dir%/sessions"
+
 #### Alias `declick-server`
 
   * Important : create first with menu option > notification area in taskbar > Left click on 'W' icon > Apache > Directory alias > Add an alias
