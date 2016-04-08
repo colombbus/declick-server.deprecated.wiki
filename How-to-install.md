@@ -112,6 +112,8 @@ On this error:
 
 You have requested a non-existent service "fos_user.doctrine_registry"
 
+Add in `config.yml`:
+
     services:
         fos_user.doctrine_registry:
         alias: doctrine
