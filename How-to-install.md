@@ -116,4 +116,4 @@ Add in `config.yml`:
 
     services:
         fos_user.doctrine_registry:
-        alias: doctrine
+            alias: doctrine
